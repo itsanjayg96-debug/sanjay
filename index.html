@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Govind Construction - Chennai</title>
+
+<style>
+:root{--bg:#f7f7f8;--accent:#1f7a6b;--muted:#666}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;background:var(--bg);color:#111;margin:0}
+.container{max-width:980px;margin:0 auto;padding:18px}
+.site-header{background:white;border-bottom:1px solid #e6e6e6;padding:18px 0}
+.site-header h1{margin:0;font-size:1.4rem;color:var(--accent)}
+.tagline{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+nav{margin-top:10px}
+nav a{margin-right:12px;text-decoration:none;color:var(--accent);font-weight:600;cursor:pointer}
+.section{display:none}
+.section.active{display:block}
+.hero{background:white;padding:22px;margin-top:18px;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.03)}
+.services, .contact-card{background:white;padding:18px;margin-top:16px;border-radius:8px;border:1px solid #eee}
+.contact-card a{color:var(--accent);text-decoration:none}
+.site-footer{padding:12px 0;text-align:center;color:var(--muted);font-size:0.9rem;margin-top:22px}
+@media(min-width:700px){
+  .site-header{display:flex;align-items:center;justify-content:space-between}
+  nav{margin-top:0}
+}
+</style>
+
+<script>
+function showPage(pageId) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.getElementById(pageId).classList.add('active');
+}
+</script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>Govind Construction</h1>
+    <p class="tagline">Trusted building construction services in Chennai</p>
+    <nav>
+      <a onclick="showPage('home')">Home</a>
+      <a onclick="showPage('extras')">Extra Work & Charges</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HOME PAGE -->
+  <section id="home" class="section active">
+    <div class="hero">
+      <h2>We build strong homes and commercial spaces</h2>
+      <p>Local, reliable construction services — from foundation to finishing. Serving Chennai only.</p>
+    </div>
+
+    <div class="services">
+      <h3>Our Services</h3>
+      <ul>
+        <li>Residential building construction</li>
+        <li>Commercial fit-outs</li>
+        <li>Renovation & extension</li>
+        <li>Project management</li>
+      </ul>
+    </div>
+
+    <div class="contact-card">
+      <h3>Contact</h3>
+      <p><strong>Govind</strong></p>
+      <p>Phone: <a href="tel:+919047489707">9047489707</a></p>
+      <p>Service area: Chennai (construction work only in Chennai)</p>
+    </div>
+  </section>
+
+  <!-- EXTRA WORK PAGE -->
+  <section id="extras" class="section">
+    <h2>Additional Work & How Charges Are Applied</h2>
+    <p>Any work outside the original agreed scope will be treated as <strong>extra work</strong>. Extra work is charged separately to keep the main contract clear and fair.</p>
+
+    <h3>How extra work charges are calculated</h3>
+    <ol>
+      <li><strong>Itemised estimate:</strong> Given before work starts.</li>
+      <li><strong>Labour:</strong> Charged per hour or per day.</li>
+      <li><strong>Materials:</strong> Charged at cost + handling if needed.</li>
+      <li><strong>Approval:</strong> Work begins only after your confirmation.</li>
+    </ol>
+
+    <h3>Example extra charges</h3>
+    <ul>
+      <li>Additional masonry — per sq.ft.</li>
+      <li>Extra plumbing/electrical points — per point.</li>
+      <li>Design changes after project start — quoted per change.</li>
+    </ul>
+
+    <p><strong>Note:</strong> All extra work requires written approval.</p>
+
+    <div class="contact-card">
+      <h3>Contact for estimates</h3>
+      <p><strong>Govind</strong></p>
+      <p>Phone: <a href="tel:+919047489707">9047489707</a></p>
+      <p>We operate only within Chennai.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; Govind Construction — Chennai. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
